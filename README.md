@@ -1,3 +1,4 @@
+
 # Esri developer agent skills
 
 Esri Developer Agent Skills provides an installable plugin, reusable skills, and an Esri-hosted MCP server for official ArcGIS developer documentation. The skills guide agents through ArcGIS application requirements, authentication, and development with ArcGIS SDKs, APIs, and supported open-source libraries. The plugin bundles the skills and MCP server for compatible clients.
@@ -60,10 +61,11 @@ Installation steps and support for skills, MCP servers, and agent extensions var
 
 - [GitHub Copilot CLI](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/plugins-finding-installing)
 - [VS Code](https://code.visualstudio.com/docs/agent-customization/agent-plugins#_install-a-plugin-from-source)
+- [ChatGPT/Codex](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt)
 - [Claude Code](https://code.claude.com/docs/en/discover-plugins#add-from-github)
 - [Cursor](https://cursor.com/docs/plugins#installing-plugins)
 - [Xcode](https://developer.apple.com/documentation/xcode/extending-and-customizing-agents#Install-agentic-coding-plug-ins)
-- [Kiro](https://kiro.dev/docs/powers/installation/#from-public-github-url)
+- [AWS Kiro](https://kiro.dev/docs/powers/installation/#from-public-github-url)
 
 After installation, start a new agent session and the CLI to verify and list the plugin, skills, and Esri MCP server for developer documentation are available.
 
