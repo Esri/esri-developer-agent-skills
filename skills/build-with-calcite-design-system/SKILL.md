@@ -35,7 +35,8 @@ Documentation can be queried using the Esri MCP server for developer documentati
 ```txt
 https://developers-mcp.arcgis.com/mcp
 ```
-Use the `search_esri_developer_docs` tool to surface authoritative documentation pages with `calcite-design-system` as the `focus_area` parameter in addition to a specified `search_term`. Use the `fetch_esri_developer_doc` tool with the `page_url` parameter set to return the full content of a documentation page in Markdown format. 
+
+Use the `search_esri_developer_docs` tool to surface authoritative documentation pages with `calcite-design-system` as the `focus_area` parameter in addition to a specified `search_term`. Use the `fetch_esri_developer_doc` tool with the `page_url` parameter set to return the full content of a documentation page in Markdown format.
 
 Clearly indicate any recommendations and assumptions that are not grounded in the official documentation. If the MCP server is unavailable, consult official documentation URLs below.
 
@@ -53,6 +54,7 @@ Clearly indicate any recommendations and assumptions that are not grounded in th
 - [Design tokens reference](https://developers.arcgis.com/calcite-design-system/foundations/tokens/reference/) - Use for a complete reference of available design tokens, including their names, values, and and deprecation status.
 - [Calcite UI Icons](https://developers.arcgis.com/calcite-design-system/foundations/iconography/ui-icons/) - Use when selecting or integrating Calcite UI icons. For icons in web components, consult the `calcite-icon` component guidance.
 - [Framework integration](https://developers.arcgis.com/calcite-design-system/resources/frameworks/) - Use for framework and TypeScript configuration, test runner setup, and Visual Studio Code IntelliSense.
+- [Localization](https://developers.arcgis.com/calcite-design-system/resources/localization/) - Use for guidance on translating component strings, numbering systems, custom message overrides, and right-to-left (RTL) layouts.
 - [Sample code](https://developers.arcgis.com/calcite-design-system/sample-code/) - Use for complete examples of application layouts and component workflows that can be adapted to a project.
 
 ## Patterns and guidelines
