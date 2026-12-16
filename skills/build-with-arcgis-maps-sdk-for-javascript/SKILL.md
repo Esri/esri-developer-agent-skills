@@ -124,7 +124,10 @@ When the task involves reusing a layer across components, read [sharing data acr
 
 Import classes, functions, and types directly from their modules, using `import type` for type-only imports and the exported types rather than the deprecated `__esri` types.
 
-Avoid generating unnecessarily complex `@arcgis/core` implementations when a component package provides an equivalent solution.
+Before creating custom UI or implementing functionality, check the SDK's component and Core API references; use an existing component, module, property, method, or class whenever it meets the requirement.
+
+Use properties and methods on `arcgis-map`, `arcgis-scene`, and `arcgis-link-chart` whenever they provide the required functionality; access a component's `view` property only for functionality the component does not expose.
+E.g., access the map through `arcgisMap.map`, not `arcgisMap.view.map`.
 
 Match generated code to the user's frontend library and follow that library's conventions.
 

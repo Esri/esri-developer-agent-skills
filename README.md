@@ -78,13 +78,16 @@ After installation, start a new agent session and the CLI to verify and list the
 **SDK/API skills**
 - [Build with ArcGIS and CesiumJS](skills/build-with-arcgis-and-cesiumjs/SKILL.md)
 - [Build with ArcGIS and OpenLayers](skills/build-with-arcgis-and-openlayers/SKILL.md)
+- [Build with ArcGIS and Leaflet](skills/build-with-arcgis-leaflet/SKILL.md) **New**
 - [Build with ArcGIS API for Python](skills/build-with-arcgis-api-for-python/SKILL.md)
 - [Build with ArcGIS and MapLibre](skills/build-with-arcgis-maplibre/SKILL.md)
 - [Build with ArcGIS Maps SDK for .NET](skills/build-with-arcgis-maps-sdk-for-dotnet/SKILL.md)
+- [Build with ArcGIS Pro SDK for .NET](skills/build-with-arcgis-pro-sdk-for-dotnet/SKILL.md) **New**
 - [Build with ArcGIS Maps SDK for Flutter](skills/build-with-arcgis-maps-sdk-for-flutter/SKILL.md)
 - [Build with ArcGIS Maps SDK for JavaScript](skills/build-with-arcgis-maps-sdk-for-javascript/SKILL.md)
 - [Build with ArcGIS Maps SDK for Kotlin](skills/build-with-arcgis-maps-sdk-for-kotlin/SKILL.md)
 - [Build with ArcGIS Maps SDK for Swift](skills/build-with-arcgis-maps-sdk-for-swift/SKILL.md)
+- [Build with ArcGIS Maps SDK for Qt](skills/build-with-arcgis-maps-sdk-for-qt/SKILL.md) **New**
 - [Build with ArcGIS Maps SDK for Unity](skills/build-with-arcgis-maps-sdk-for-unity/SKILL.md)
 - [Build with ArcGIS Maps SDK for Unreal Engine](skills/build-with-arcgis-maps-sdk-for-unreal-engine/SKILL.md)
 - [Build with ArcGIS REST JS](skills/build-with-arcgis-rest-js/SKILL.md)
