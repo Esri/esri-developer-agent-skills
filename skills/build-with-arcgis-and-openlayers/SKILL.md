@@ -69,7 +69,7 @@ Clearly indicate any recommendations and assumptions that are not grounded in th
 - **API keys**: Use `ApiKeyManager.fromKey(apiKey)` from `@esri/arcgis-rest-request` as REST JS `authentication`. Grant least privileges/item access; restrict browser keys by referrer. Browser keys are visible, even when set via build-time env vars. Never expose client secrets.
 - **OAuth**: Use REST JS `ArcGISIdentityManager` with PKCE and exact redirect URIs.
 - **Native OL sources**: REST JS does not integrate directly. Attach/refresh credentials in source loaders or `tileLoadFunction`; never expose client secrets or log tokenized URLs.
-- See `arcgis-rest-js` and `follow-esri-authentication-patterns` skills.
+- See `build-with-arcgis-rest-js` and `follow-arcgis-authentication-patterns` skills.
 
 ### Basemaps, styles, and attribution
 - Apply Basemap Styles v2 with `ol-mapbox-style` `apply(layerGroup, styleUrl)` to a dedicated `LayerGroup`, then add it to the map.
